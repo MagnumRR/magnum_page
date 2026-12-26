@@ -1,3 +1,4 @@
+/* Estrutura Base */
 * {
     box-sizing: border-box;
     font-family: Calibri;
@@ -6,7 +7,7 @@
 }
 
 body {
-    background-image: image-set("fundo_azul_avif.avif");
+    background-image: image-set("/assets/fundo_azul_2.jpg");
     margin: 8px;
 }
 
@@ -38,7 +39,7 @@ header {
     background-color: darkgray;
     border-radius: 8px;
 }
-
+/*Título - Magnum*/
 h1 {
     font-size: 5dvi;
     font-family: "Seaweed Script";
@@ -96,14 +97,19 @@ nav > ul > li + li {
 }
 
 .m-subt {
-    color: yellow;
+    color: darkblue;
+    font-weight: 1000;
+    background-color: darkgray;
+    border-radius: 10px;
+    text-align: center;
+    padding: 3px;
 }
 
 footer {
     background-color: darkgrey;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-end;
     justify-content: center;
     min-height: 70px;
     padding: 8px;
@@ -112,11 +118,14 @@ footer {
 
 footer > p {
     margin: 0;
-    color: white;
+    color: blue;
 }
 
-li {
-    list-style: image-set("carraca.png");
+.i-itens {
+    list-style: image-set("assets/carraca.png");
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
 }
 
 @media (max-width: 640px) {
