@@ -7,7 +7,7 @@
 }
 
 body {
-    background-image: image-set("/assets/fundo_azul_2.jpg");
+    background-image: image-set("assets/fundo_azul_4.png");
     margin: 8px;
 }
 
@@ -61,9 +61,10 @@ h1 {
     margin: 0 0 0 10px;
 }
 
-#subt {
-    color: antiquewhite;
+.subt {
+    color: darkblue;
     font-size: 2dvi;
+    font-style: italic;
 }
 
 section {
@@ -123,9 +124,10 @@ footer > p {
 
 .i-itens {
     list-style: image-set("assets/carraca.png");
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
+}
+
+.i-itens > li {
+    padding-left: 10px;
 }
 
 @media (max-width: 640px) {
