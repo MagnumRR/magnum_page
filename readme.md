@@ -1,2 +1,1 @@
-# Portifólio Profissional
-    Magnum Ribeiro Rodrigues dos Santos
+# Currículo Magnum
